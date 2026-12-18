@@ -1,3 +1,5 @@
+"""Cat's Out-of-Office: writes the cat's auto-reply to /output/entry.txt."""
+
 import os
 
 LINE = (
